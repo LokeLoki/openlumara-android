@@ -4,8 +4,9 @@ Android client for the OpenLumara self-hosted AI chat server (Kotlin / Jetpack C
 
 ## Latest release
 
-- `OpenLumara-Android-v0.1.0-beta.1.apk` — v0.1.0-beta.1, 2.0 MB
-- `OpenLumara-Android-v0.1.0-beta.1.apk.sha256` — checksum for verification
+- `OpenLumara-Android-v0.1.0-beta.2.apk` — v0.1.0-beta.2, 2.0 MB
+- `OpenLumara-Android-v0.1.0-beta.2.apk.sha256` — checksum for verification
+- Previous: `OpenLumara-Android-v0.1.0-beta.1.apk`
 
 ## Install
 
